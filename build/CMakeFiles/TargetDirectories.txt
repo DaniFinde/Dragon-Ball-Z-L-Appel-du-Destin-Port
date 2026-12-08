@@ -1,0 +1,3 @@
+C:/Users/Dani/Desktop/Intento de Port de Dragon Ball Z La Llamada del Destino/build/CMakeFiles/DBZAppelPC.dir
+C:/Users/Dani/Desktop/Intento de Port de Dragon Ball Z La Llamada del Destino/build/CMakeFiles/edit_cache.dir
+C:/Users/Dani/Desktop/Intento de Port de Dragon Ball Z La Llamada del Destino/build/CMakeFiles/rebuild_cache.dir

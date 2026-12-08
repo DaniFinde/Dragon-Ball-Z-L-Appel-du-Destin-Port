@@ -1,0 +1,15 @@
+# ninja log v7
+3	625	8180311221192423	CMakeFiles/DBZAppelPC.dir/src/main.cpp.obj	20461f294bc17aae
+632	715	8180311227475387	DBZAppelPC.exe	52261d3937f0ffe9
+7	181	8180413874121762	CMakeFiles/DBZAppelPC.dir/src/graphics/GenesisPlaneDecoder.cpp.obj	2552ee0673091bdb
+4	191	8180413874086753	CMakeFiles/DBZAppelPC.dir/src/graphics/GenesisTileDecoder.cpp.obj	c134020b6d2d0302
+11	346	8180413874156762	CMakeFiles/DBZAppelPC.dir/src/graphics/GenesisResource.cpp.obj	5a3ef0f2e21b60a3
+346	430	8180413877511759	DBZAppelPC.exe	8bbdccbbb88ea28e
+4	716	8180414616245138	CMakeFiles/DBZAppelPC.dir/src/main.cpp.obj	20461f294bc17aae
+716	800	8180414623361642	DBZAppelPC.exe	8bbdccbbb88ea28e
+5	745	8180416216431133	CMakeFiles/DBZAppelPC.dir/src/main.cpp.obj	20461f294bc17aae
+745	830	8180416223833697	DBZAppelPC.exe	8bbdccbbb88ea28e
+5	765	8180418789244766	CMakeFiles/DBZAppelPC.dir/src/main.cpp.obj	20461f294bc17aae
+765	853	8180418796840050	DBZAppelPC.exe	8bbdccbbb88ea28e
+5	915	8180419641509856	CMakeFiles/DBZAppelPC.dir/src/main.cpp.obj	20461f294bc17aae
+916	1001	8180419650620692	DBZAppelPC.exe	8bbdccbbb88ea28e
